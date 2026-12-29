@@ -1,4 +1,10 @@
 const mongoose = require('mongoose');
+// The public demo must never write to the local lab collection.
+const collection = process.env.MONGODB_COLLECTION ||
+  (process.env.RENDER ? 'sensors_render' : 'sensors');
+if (process.env.RENDER && collection === 'sensors') {
+  throw new Error('Use a separate collection for the public demo');
+}
 const sensorSchema = new mongoose.Schema({
   name: { type: String, required: true, trim: true,
     maxlength: 100 },
@@ -12,7 +18,7 @@ const sensorSchema = new mongoose.Schema({
   noiseLevel: { type: Number, required: true,
     min: 0, max: 140 },
   isOnline: { type: Boolean, default: true, required: true }
-}, { timestamps: true, collection: 'sensors',
+}, { timestamps: true, collection,
   versionKey: false, toJSON: { virtuals: true } });
 sensorSchema.index({ location: 1 });
 sensorSchema.index({ status: 1 });

@@ -44,7 +44,11 @@ async function get(req, res) {
   return found(await Sensor.findById(idOf(req)), res);
 }
 async function create(req, res) {
-  const doc = await Sensor.create(bodyOf(req));
+  const body = bodyOf(req);
+  if (process.env.RENDER && await Sensor.countDocuments({}).limit(150) >= 150) {
+    return res.status(429).json({ error: 'Demo collection is full' });
+  }
+  const doc = await Sensor.create(body);
   res.status(201).json(doc);
 }
 async function update(req, res) {
