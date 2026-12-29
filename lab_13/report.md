@@ -6,7 +6,7 @@
 
 [Angular](http://localhost:4200/sensors) · [REST API](http://localhost:3000/api/sensors/search) · [Статистика](http://localhost:3000/api/sensors/statistics/summary) · [Стан сервера](http://localhost:3000/health)
 
-Angular і Express працювали локально, база даних розміщена в MongoDB Atlas. [Вихідний код на GitHub](https://github.com/Vladanprogrammer/Web-programming-subject/tree/main/lab_13). Розгортання на Render не виконувалося. Команди запуску наведено в [README.md](README.md).
+Angular і Express працювали локально, база даних розміщена в MongoDB Atlas. [Вихідний код на GitHub](https://github.com/Vladanprogrammer/Web-programming-subject/tree/main/lab_13). На Render розгорнуто [Angular](https://vladan-web-lab13-yi6v.onrender.com/sensors) і [спільний API робіт №12–13](https://vladan-web-lab12-yi6v.onrender.com/api/sensors/search). Для публічної демонстрації використано окрему колекцію sensors_render. Наведені нижче скриншоти та журнал зберігають результати локальної перевірки з Atlas. Команди запуску наведено в [README.md](README.md).
 
 ## Реалізація
 

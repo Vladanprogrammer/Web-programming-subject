@@ -10,7 +10,7 @@
 | [№10](lab_10/) | Сервер Node.js та Express | [Сенсори на Render](https://vladan-web-lab10-yi6v.onrender.com/api/sensors) · [Маршрути GET](lab_10/README.md) |
 | [№11](lab_11/) | REST API, валідація та статистика | [Статистика на Render](https://vladan-web-lab11-yi6v.onrender.com/api/sensors/stats) · [Запуск API](lab_11/README.md) |
 | [№12](lab_12/) | MongoDB Atlas, пошук і агрегація | [Пошук на Render](https://vladan-web-lab12-yi6v.onrender.com/api/sensors/search) · [Звіт Word](lab_12/Лабораторна%20робота%2012.docx) · [Результати](https://vladanprogrammer.github.io/Web-programming-subject/lab_12/Акустична%20варта.html) |
-| [№13](lab_13/) | Angular, Express і MongoDB Atlas | [Звіт](lab_13/report.md) · [Результати](https://vladanprogrammer.github.io/Web-programming-subject/lab_13/Акустична%20варта.html) |
+| [№13](lab_13/) | Angular, Express і MongoDB Atlas | [Відкрити Angular на Render](https://vladan-web-lab13-yi6v.onrender.com/sensors) · [Звіт](lab_13/report.md) · [Результати](https://vladanprogrammer.github.io/Web-programming-subject/lab_13/Акустична%20варта.html) |
 
 Для №7 використано шість записів із методички. Підключення власного ресурсу MockAPI описано в [інструкції](lab_7/README.md).
 
