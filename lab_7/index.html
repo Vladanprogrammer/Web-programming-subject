@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Акустична варта — дані API</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <script type="module" src="./js/sensors.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <h1>Акустична варта</h1>
+    <p>Моніторинг шуму в районах Львова</p>
+  </header>
+  <main class="wrap">
+    <section>
+      <h2>Поточний моніторинг</h2>
+      <div class="monitor">
+        <div class="metric"><span>Джерело даних</span><strong id="source"></strong></div>
+        <div class="metric"><span>Метод HTTP</span><strong>GET</strong></div>
+        <div class="metric"><span>Ресурс</span><strong>sensors</strong></div>
+      </div>
+    </section>
+    <section>
+      <h2>Активні сенсори</h2>
+      <p id="load-message" class="notice" role="status">Завантаження сенсорів…</p>
+      <div id="sensors" class="sensor-list"></div>
+    </section>
+  </main>
+  <footer>Лабораторна робота №7 · Навчальні дані</footer>
+</body>
+</html>
