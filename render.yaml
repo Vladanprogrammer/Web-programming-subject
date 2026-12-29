@@ -54,7 +54,7 @@ services:
       - key: SEED_ON_START
         value: "true"
       - key: CORS_ORIGIN
-        value: "http://localhost:4200,https://vladan-web-lab13.onrender.com"
+        value: "http://localhost:4200,https://vladan-web-lab13-yi6v.onrender.com"
 
   - type: web
     name: vladan-web-lab13
@@ -68,10 +68,7 @@ services:
       - key: NODE_VERSION
         value: "24.15.0"
       - key: API_ORIGIN
-        fromService:
-          type: web
-          name: vladan-web-lab12
-          envVarKey: RENDER_EXTERNAL_URL
+        value: "https://vladan-web-lab12-yi6v.onrender.com"
     routes:
       - type: rewrite
         source: /*
