@@ -1,3 +1,23 @@
+# Web-програмування
+
+Кожна папка містить окрему версію навчального проєкту. Для запуску серверних робіт відкрийте README у відповідній папці.
+
+| Робота | Тема | Перегляд або запуск |
+| --- | --- | --- |
+| [№5](lab_5/) | Класи JavaScript та облік вимірювань | [GitHub Pages](https://vladanprogrammer.github.io/Web-programming-subject/lab_5/) |
+| [№7](lab_7/) | Завантаження сенсорів через Fetch API | [GitHub Pages](https://vladanprogrammer.github.io/Web-programming-subject/lab_7/) · [Навчальний JSON](lab_7/api/v1/sensors.json) |
+| [№9](lab_9/) | Керування сенсорами в Angular | [GitHub Pages](https://vladanprogrammer.github.io/Web-programming-subject/lab_9/dist/acoustic-watch/browser/) |
+| [№10](lab_10/) | Сервер Node.js та Express | [Маршрути GET](lab_10/README.md) |
+| [№11](lab_11/) | REST API, валідація та статистика | [Запуск API](lab_11/README.md) |
+| [№12](lab_12/) | MongoDB Atlas, пошук і агрегація | [Звіт Word](lab_12/Лабораторна%20робота%2012.docx) · [Результати](https://vladanprogrammer.github.io/Web-programming-subject/lab_12/Акустична%20варта.html) |
+| [№13](lab_13/) | Angular, Express і MongoDB Atlas | [Звіт](lab_13/report.md) · [Результати](https://vladanprogrammer.github.io/Web-programming-subject/lab_13/Акустична%20варта.html) |
+
+Для №7 використано шість записів із методички. Підключення власного ресурсу MockAPI описано в [інструкції](lab_7/README.md). Для №12 та №13 потрібна власна конфігурація MongoDB. На GitHub Pages для цих двох робіт доступні збережені результати перевірок.
+
+## Попередні роботи
+
+[№1 · Мої 3 найкращі міста світу](https://vladanprogrammer.github.io/Web-programming-subject/) · [№2 · HTML та CSS](lab-2/) · [№3 · Адаптивна верстка](Lab-3/)
+
 # Мої 3 найкращі міста світу
 
 Навчальний статичний багатосторінковий web-сайт (лабораторна робота №1 з дисципліни «WEB-програмування»).

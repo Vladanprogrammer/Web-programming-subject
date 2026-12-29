@@ -1,0 +1,382 @@
+{
+  "health": {
+    "status": "ok",
+    "database": "connected"
+  },
+  "events": [
+    {
+      "step": 1,
+      "method": "GET",
+      "path": "/api/sensors/search?sort=createdAt&order=desc&page=1&limit=10",
+      "status": 200
+    },
+    {
+      "step": 1,
+      "method": "GET",
+      "path": "/api/sensors/statistics/summary",
+      "status": 200
+    },
+    {
+      "step": 2,
+      "method": "POST",
+      "path": "/api/sensors",
+      "status": 201
+    },
+    {
+      "step": 2,
+      "method": "GET",
+      "path": "/api/sensors/search?sort=createdAt&order=desc&page=1&limit=10",
+      "status": 200
+    },
+    {
+      "step": 2,
+      "method": "GET",
+      "path": "/api/sensors/statistics/summary",
+      "status": 200
+    },
+    {
+      "step": 3,
+      "method": "GET",
+      "path": "/api/sensors/search?sort=createdAt&order=desc&page=1&limit=10",
+      "status": 200
+    },
+    {
+      "step": 3,
+      "method": "GET",
+      "path": "/api/sensors/statistics/summary",
+      "status": 200
+    },
+    {
+      "step": 4,
+      "method": "PATCH",
+      "path": "/api/sensors/6b3083d27ab54671c9981e5f",
+      "status": 200
+    },
+    {
+      "step": 4,
+      "method": "GET",
+      "path": "/api/sensors/search?sort=createdAt&order=desc&page=1&limit=10",
+      "status": 200
+    },
+    {
+      "step": 4,
+      "method": "GET",
+      "path": "/api/sensors/statistics/summary",
+      "status": 200
+    },
+    {
+      "step": 5,
+      "method": "GET",
+      "path": "/api/sensors/search?search=Demo-13&status=active&sort=createdAt&order=desc&page=1&limit=10",
+      "status": 200
+    },
+    {
+      "step": 6,
+      "method": "GET",
+      "path": "/api/sensors/search?sort=createdAt&order=desc&page=1&limit=10",
+      "status": 200
+    },
+    {
+      "step": 6,
+      "method": "GET",
+      "path": "/api/sensors/search?sort=batteryLevel&order=desc&page=1&limit=10",
+      "status": 200
+    },
+    {
+      "step": 6,
+      "method": "GET",
+      "path": "/api/sensors/search?sort=batteryLevel&order=desc&page=2&limit=10",
+      "status": 200
+    },
+    {
+      "step": 6,
+      "method": "GET",
+      "path": "/api/sensors/search?sort=batteryLevel&order=desc&page=3&limit=10",
+      "status": 200
+    },
+    {
+      "step": 6,
+      "method": "GET",
+      "path": "/api/sensors/search?sort=batteryLevel&order=desc&page=4&limit=10",
+      "status": 200
+    },
+    {
+      "step": 6,
+      "method": "GET",
+      "path": "/api/sensors/search?sort=batteryLevel&order=desc&page=3&limit=10",
+      "status": 200
+    },
+    {
+      "step": 6,
+      "method": "GET",
+      "path": "/api/sensors/search?sort=createdAt&order=desc&page=1&limit=10",
+      "status": 200
+    },
+    {
+      "step": 7,
+      "method": "GET",
+      "path": "/api/sensors/search?search=NoSensor-13&sort=createdAt&order=desc&page=1&limit=10",
+      "status": 200
+    },
+    {
+      "step": 7,
+      "method": "GET",
+      "path": "/api/sensors/search?sort=createdAt&order=desc&page=1&limit=10",
+      "status": 200
+    },
+    {
+      "step": 9,
+      "method": "DELETE",
+      "path": "/api/sensors/6b3083d27ab54671c9981e5f",
+      "status": 204
+    },
+    {
+      "step": 9,
+      "method": "GET",
+      "path": "/api/sensors/search?sort=createdAt&order=desc&page=1&limit=10",
+      "status": 200
+    },
+    {
+      "step": 9,
+      "method": "GET",
+      "path": "/api/sensors/statistics/summary",
+      "status": 200
+    },
+    {
+      "step": 10,
+      "method": "GET",
+      "path": "/api/sensors/search?sort=createdAt&order=desc&page=1&limit=10",
+      "status": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "step": 10,
+      "method": "GET",
+      "path": "/api/sensors/statistics/summary",
+      "status": "net::ERR_CONNECTION_REFUSED"
+    },
+    {
+      "step": 10,
+      "method": "GET",
+      "path": "/api/sensors/search?sort=createdAt&order=desc&page=1&limit=10",
+      "status": 200
+    },
+    {
+      "step": 10,
+      "method": "GET",
+      "path": "/api/sensors/statistics/summary",
+      "status": 200
+    }
+  ],
+  "snap": [
+    {
+      "step": 0,
+      "count": 30,
+      "low": 5,
+      "doc": null
+    },
+    {
+      "step": 2,
+      "count": 31,
+      "low": 5,
+      "doc": {
+        "_id": "6b3083d27ab54671c9981e5f",
+        "name": "Demo-13",
+        "location": "Львів",
+        "status": "active",
+        "batteryLevel": 50,
+        "noiseLevel": 45,
+        "isOnline": true
+      }
+    },
+    {
+      "step": 3,
+      "count": 31,
+      "low": 5,
+      "doc": {
+        "_id": "6b3083d27ab54671c9981e5f",
+        "name": "Demo-13",
+        "location": "Львів",
+        "status": "active",
+        "batteryLevel": 50,
+        "noiseLevel": 45,
+        "isOnline": true
+      }
+    },
+    {
+      "step": 4,
+      "count": 31,
+      "low": 6,
+      "doc": {
+        "_id": "6b3083d27ab54671c9981e5f",
+        "name": "Demo-13",
+        "location": "Львів",
+        "status": "active",
+        "batteryLevel": 15,
+        "noiseLevel": 45,
+        "isOnline": true
+      }
+    },
+    {
+      "step": 9,
+      "count": 31,
+      "low": 6,
+      "doc": {
+        "_id": "6b3083d27ab54671c9981e5f",
+        "name": "Demo-13",
+        "location": "Львів",
+        "status": "active",
+        "batteryLevel": 15,
+        "noiseLevel": 45,
+        "isOnline": true
+      }
+    },
+    {
+      "step": 9,
+      "count": 30,
+      "low": 5,
+      "doc": null
+    },
+    {
+      "step": 10,
+      "count": 30,
+      "low": 5,
+      "doc": null
+    }
+  ],
+  "stats": {
+    "1": [
+      "30",
+      "15",
+      "10",
+      "5",
+      "5",
+      "56.5%",
+      "62 дБ",
+      "94 дБ"
+    ],
+    "2": [
+      "31",
+      "16",
+      "10",
+      "5",
+      "5",
+      "56.3%",
+      "61.5 дБ",
+      "94 дБ"
+    ],
+    "3": [
+      "31",
+      "16",
+      "10",
+      "5",
+      "5",
+      "56.3%",
+      "61.5 дБ",
+      "94 дБ"
+    ],
+    "4": [
+      "31",
+      "16",
+      "10",
+      "5",
+      "6",
+      "55.2%",
+      "61.5 дБ",
+      "94 дБ"
+    ],
+    "5": [
+      "31",
+      "16",
+      "10",
+      "5",
+      "6",
+      "55.2%",
+      "61.5 дБ",
+      "94 дБ"
+    ],
+    "6": [
+      "31",
+      "16",
+      "10",
+      "5",
+      "6",
+      "55.2%",
+      "61.5 дБ",
+      "94 дБ"
+    ],
+    "7": [
+      "31",
+      "16",
+      "10",
+      "5",
+      "6",
+      "55.2%",
+      "61.5 дБ",
+      "94 дБ"
+    ],
+    "8": [
+      "31",
+      "16",
+      "10",
+      "5",
+      "6",
+      "55.2%",
+      "61.5 дБ",
+      "94 дБ"
+    ],
+    "9": [
+      "30",
+      "15",
+      "10",
+      "5",
+      "5",
+      "56.5%",
+      "62 дБ",
+      "94 дБ"
+    ],
+    "10": [
+      "30",
+      "15",
+      "10",
+      "5",
+      "5",
+      "56.5%",
+      "62 дБ",
+      "94 дБ"
+    ]
+  },
+  "order": [
+    99,
+    98,
+    97,
+    96,
+    95,
+    89,
+    88,
+    87,
+    86,
+    85,
+    69,
+    68,
+    67,
+    66,
+    65,
+    49,
+    48,
+    47,
+    46,
+    45,
+    29,
+    28,
+    27,
+    26,
+    25,
+    16,
+    15,
+    15,
+    14,
+    13,
+    12
+  ],
+  "id": "6b3083d27ab54671c9981e5f"
+}
