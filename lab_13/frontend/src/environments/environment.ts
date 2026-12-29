@@ -1,5 +1,7 @@
+const apiOrigin = document.querySelector<HTMLMetaElement>('meta[name="api-origin"]')?.content
+  || 'http://localhost:3000';
+
 export const environment = {
   production: true,
-  // Для окремого хостингу вкажіть адресу свого API.
-  apiUrl: 'http://localhost:3000/api/sensors'
+  apiUrl: apiOrigin + '/api/sensors'
 };

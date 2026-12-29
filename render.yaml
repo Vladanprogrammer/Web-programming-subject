@@ -1,0 +1,78 @@
+# Акустична варта — один безкоштовний API для №12 та №13.
+# MONGODB_URI задається лише в Render для сервера №12.
+services:
+  - type: web
+    name: vladan-web-lab10
+    runtime: node
+    plan: free
+    region: frankfurt
+    branch: main
+    rootDir: lab_10
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /api/sensors
+    autoDeployTrigger: "off"
+    envVars:
+      - key: NODE_VERSION
+        value: "24.15.0"
+
+  - type: web
+    name: vladan-web-lab11
+    runtime: node
+    plan: free
+    region: frankfurt
+    branch: main
+    rootDir: lab_11
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /api/sensors/stats
+    autoDeployTrigger: "off"
+    envVars:
+      - key: NODE_VERSION
+        value: "24.15.0"
+
+  - type: web
+    name: vladan-web-lab12
+    runtime: node
+    plan: free
+    region: frankfurt
+    branch: main
+    rootDir: lab_12
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeployTrigger: "off"
+    envVars:
+      - key: NODE_VERSION
+        value: "24.15.0"
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DB
+        value: acoustic_guard
+      - key: MONGODB_COLLECTION
+        value: sensors_render
+      - key: SEED_ON_START
+        value: "true"
+      - key: CORS_ORIGIN
+        value: "http://localhost:4200,https://vladan-web-lab13.onrender.com"
+
+  - type: web
+    name: vladan-web-lab13
+    runtime: static
+    branch: main
+    rootDir: lab_13/frontend
+    buildCommand: npm ci --include=dev && npm run build:render
+    staticPublishPath: dist/acoustic-watch/browser
+    autoDeployTrigger: "off"
+    envVars:
+      - key: NODE_VERSION
+        value: "24.15.0"
+      - key: API_ORIGIN
+        fromService:
+          type: web
+          name: vladan-web-lab12
+          envVarKey: RENDER_EXTERNAL_URL
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
